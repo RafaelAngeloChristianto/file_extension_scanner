@@ -1,0 +1,17 @@
+{
+  "filename": "RM_Proposal.pdf",
+  "filesize_bytes": 302006,
+  "filesize_human": "294.93 KB",
+  "detected_type": "PDF Document",
+  "magic_signature_hex": "25504446",
+  "extension": "pdf",
+  "extension_spoof": false,
+  "extension_spoof_note": null,
+  "md5": "a3574ab8f0c7b37c52505e05c4434050",
+  "sha1": "d1797151939e18b58513f9e0e4e7dcdf43296a65",
+  "sha256": "048ad1a7ab7cea4dcfc855d77b2f677fde4b5f372efd8d2cd46a5c1f24d4bb6d",
+  "entropy_bits_per_byte": 7.8274,
+  "hex_preview": "00000000  25 50 44 46 2d 31 2e 34 0a 25 d3 eb e9 e1 0a 31   |%PDF-1.4.%.....1|\n00000010  20 30 20 6f 62 6a 0a 3c 3c 2f 54 69 74 6c 65 20   | 0 obj.<</Title |\n00000020  28 52 4d 20 50 72 6f 70 6f 73 61 6c 29 0a 2f 50   |(RM Proposal)./P|\n00000030  72 6f 64 75 63 65 72 20 28 53 6b 69 61 2f 50 44   |roducer (Skia/PD|\n00000040  46 20 6d 31 34 34 20 47 6f 6f 67 6c 65 20 44 6f   |F m144 Google Do|\n00000050  63 73 20 52 65 6e 64 65 72 65 72 29 3e 3e 0a 65   |cs Renderer)>>.e|\n00000060  6e 64 6f 62 6a 0a 33 20 30 20 6f 62 6a 0a 3c 3c   |ndobj.3 0 obj.<<|\n00000070  2f 63 61 20 31 0a 2f 42 4d 20 2f 4e 6f 72 6d 61   |/ca 1./BM /Norma|\n00000080  6c 3e 3e 0a 65 6e 64 6f 62 6a 0a 38 20 30 20 6f   |l>>.endobj.8 0 o|\n00000090  62 6a 0a 3c 3c 2f 4e 20 33 0a 2f 46 69 6c 74 65   |bj.<</N 3./Filte|\n000000a0  72 20 2f 46 6c 61 74 65 44 65 63 6f 64 65 0a 2f   |r /FlateDecode./|\n000000b0  4c 65 6e 67 74 68 20 32 39 36 3e 3e 20 73 74 72   |Length 296>> str|\n000000c0  65 61 6d 0a 78 9c 7d 90 bd 4a c3 60 14 86 1f 6b   |eam.x.}..J.`...k|\n000000d0  41 14 c5 41 87 0e 0e 19 1c 5c d4 fe 68 7f c0 a5   |A..A.....\\..h...|\n000000e0  ad 58 5c 5b 85 56 a7 34 4d 8b d8 9f 90 a6 e8 05   |.X\\[.V.4M.......|\n000000f0  e8 e6 e0 ea 26 2e de 80 e8 65 28 08 0e e2 e0 25   |....&....e(....%|",
+  "scan_timestamp": "2025-11-29T14:26:02.196682Z",
+  "uploader_ip": "127.0.0.1"
+}
